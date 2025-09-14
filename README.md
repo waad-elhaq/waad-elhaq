@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is ... and I'm a ..., from ....</p>
+<p align="left">My name is Waad Elhaq Slama and I'm a Robotics/Web builder, from Siliana Tunisia</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since ...<br>📚 I'm currently learning ...<br>🎯 Goals: ...<br>🎲 Fun fact: ...</p>
+<p align="left">✨ Creating websites since 2025<br>📚 I'm currently learning Network Fundamentals<br>🎯 Goals: Building  an Industrial Intelligence</p>
 
 ###
 
